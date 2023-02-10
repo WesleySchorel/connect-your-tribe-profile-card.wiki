@@ -19,8 +19,8 @@ Gegevens die uit de API komen:
 <img src="<%= member.avatar %>" alt="Foto van Wesley">
 ```
 ```html
-      <h1><%= member.name %> <%= member.surname %></h1>
-      <p>"<%= member.bio.html %>"</p>
+<h1><%= member.name %> <%= member.surname %></h1>
+<p>"<%= member.bio.html %>"</p>
 ```
 
 ## Integreren
