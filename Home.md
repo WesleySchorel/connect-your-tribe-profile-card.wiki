@@ -14,7 +14,7 @@ const url = 'https://whois.fdnd.nl/api/v1/member/wesley-schorel'
 const data = await fetch(url).then((response) => response.json())
 ```
 
-````js
+```js
       <h1><%= member.name %> <%= member.surname %></h1>
       <p>"<%= member.bio.html %>"</p>
 ```
