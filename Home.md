@@ -8,8 +8,9 @@ k heb een Workshop Node over het ontwerpen en maken van je visitekaartje met Nod
 Fotos maken en toevoegen
 
 ## Bouwen
+Variabele met de url van de json data
 ```js
-const url = 'https://whois.fdnd.nl/api/v1/member/wesley-schorel'
+const url = 'https://whois.fdnd.nl/api/v1/member/wesley-schorel' 
 const data = await fetch(url).then((response) => response.json())
 ```
 
