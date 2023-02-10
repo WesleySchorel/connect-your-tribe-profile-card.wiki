@@ -6,6 +6,7 @@ k heb een Workshop Node over het ontwerpen en maken van je visitekaartje met Nod
 
 
 ## Ontwerpen
+Fotos maken en toevoegen
 
 ## Bouwen
 
