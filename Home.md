@@ -9,6 +9,15 @@ k heb een Workshop Node over het ontwerpen en maken van je visitekaartje met Nod
 Fotos maken en toevoegen
 
 ## Bouwen
+```js
+const url = 'https://whois.fdnd.nl/api/v1/member/wesley-schorel'
+const data = await fetch(url).then((response) => response.json())
+```
+
+````js
+      <h1><%= member.name %> <%= member.surname %></h1>
+      <p>"<%= member.bio.html %>"</p>
+```
 
 ## Integreren
 Daarna heb ik mijn visitekaartje gepusht naar Github en via cyclic.sh mijn github gekoppelt om zo de juiste repo te selecteren zodat mijn kaartje via cyclic.sh gepubliceerd staat.
