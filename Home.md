@@ -8,6 +8,8 @@ k heb een Workshop Node over het ontwerpen en maken van je visitekaartje met Nod
 Fotos maken en toevoegen
 
 ## Bouwen
+Tijdens de bouwfase heb ik mijn gegevens opgehaald uit de Rest API van http://whois.fdnd.nl/ 
+
 Variabele met de url van de json data
 ```js
 const url = 'https://whois.fdnd.nl/api/v1/member/wesley-schorel' 
