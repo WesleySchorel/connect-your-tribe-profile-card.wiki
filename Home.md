@@ -22,4 +22,4 @@ const data = await fetch(url).then((response) => response.json())
 Daarna heb ik mijn visitekaartje gepusht naar Github en via cyclic.sh mijn github gekoppelt om zo de juiste repo te selecteren zodat mijn kaartje via cyclic.sh gepubliceerd staat.
 
 ## Testen
-Ik heb mijn visitekaartje getest op mijn laptop door een server te starten met de terminal. Ik heb de gegeven link van cyclic.sh getest en alles werkte.
+Tijdens het testen heb ik mijn html en css getest. Alles verbond op de juiste manier met elkaar in ejs en alles werkte. Ik heb mijn visitekaartje getest op mijn laptop door een server te starten met de terminal. Ik heb tijdens de integratie fase mijn website gepusht naar github en online gezet met cyclic en heb deze getest in de testfase de gegeven link van cyclic.sh werkte.
