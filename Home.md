@@ -22,3 +22,4 @@ const data = await fetch(url).then((response) => response.json())
 Daarna heb ik mijn visitekaartje gepusht naar Github en via cyclic.sh mijn github gekoppelt om zo de juiste repo te selecteren zodat mijn kaartje via cyclic.sh gepubliceerd staat.
 
 ## Testen
+Ik heb mijn visitekaartje getest op mijn laptop door een server te starten met de terminal. Ik heb de gegeven link van cyclic.sh getest en alles werkte.
