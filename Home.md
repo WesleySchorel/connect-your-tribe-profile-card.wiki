@@ -1,9 +1,8 @@
 ## Introductie
-Deze week zijn we begonnen met Node
+Deze week zijn we begonnen met het maken van een herontwerp van ons eerste visitekaartje in Node.
 
 ## Analyseren
-k heb een Workshop Node over het ontwerpen en maken van je visitekaartje met Node gehad. Hier heb ik geleerd hoe ik een visitekaartje kan met door het gebruiken van Node.
-
+k heb een Workshop Node over het ontwerpen en maken van je visitekaartje met Node gehad. Hier heb ik geleerd hoe ik een visitekaartje kan met door het gebruiken van Node. 
 
 ## Ontwerpen
 Fotos maken en toevoegen
